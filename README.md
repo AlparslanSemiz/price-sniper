@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [deal-watch](https://github.com/AlparslanSemiz/deal-watch) as its watchlist feature. This repository is archived.
+
 <h1 align="center">PriceSniper</h1>
 <p align="center">Tracks electronics prices on Geizhals.de and Kleinanzeigen.de and warns you when a price leaves the range you set.</p>
 
